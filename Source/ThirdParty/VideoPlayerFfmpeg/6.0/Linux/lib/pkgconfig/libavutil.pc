@@ -1,0 +1,14 @@
+prefix=/opt/ffmpeg-build/ffmpeg-6.1.4/build/install
+exec_prefix=${prefix}
+libdir=/opt/ffmpeg-build/ffmpeg-6.1.4/build/install/lib
+includedir=/opt/ffmpeg-build/ffmpeg-6.1.4/build/install/include
+
+Name: libavutil
+Description: FFmpeg utility library
+Version: 58.29.100
+Requires: 
+Requires.private: 
+Conflicts:
+Libs: -L${libdir}  -lavutil 
+Libs.private: -pthread -lvdpau -lX11 -lm -ldrm -latomic -lX11
+Cflags: -I${includedir}

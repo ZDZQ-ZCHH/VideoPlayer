@@ -1,0 +1,52 @@
+{
+  "CanContainContent": true,
+  "Category": "Other",
+  "CreatedBy": "",
+  "CreatedByURL": "",
+  "Description": "FFmpeg based video decode and playback plugin",
+  "DocsURL": "",
+  "FileVersion": 3,
+  "Guid": "B7E4A1C2-3F8D-4E57-9A16-2C5D8F0B4A73",
+  "FriendlyName": "VideoPlayer",
+  "Installed": false,
+  "IsBetaVersion": false,
+  "IsExperimentalVersion": false,
+  "MarketplaceURL": "",
+  "Modules": [
+    {
+      "LoadingPhase": "Default",
+      "Name": "VideoPlayerCore",
+      "PlatformAllowList": [
+        "Win64",
+        "Linux"
+      ],
+      "Type": "Runtime",
+      "WhitelistPlatforms": [
+        "Win64",
+        "Linux"
+      ]
+    },
+    {
+      "LoadingPhase": "PreDefault",
+      "Name": "VideoPlayer",
+      "PlatformAllowList": [
+        "Win64",
+        "Linux"
+      ],
+      "Type": "Runtime",
+      "WhitelistPlatforms": [
+        "Win64",
+        "Linux"
+      ]
+    }
+  ],
+  "Plugins": [
+    {
+      "Enabled": false,
+      "Name": "OpenCV"
+    }
+  ],
+  "SupportURL": "",
+  "Version": 1,
+  "VersionName": "1.0"
+}
